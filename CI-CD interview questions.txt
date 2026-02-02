@@ -1,0 +1,113 @@
+Use this. Memorize it. Deliver it clean.
+
+“I have around 3+ years of hands-on experience in containerized application platforms and CI/CD driven environments, with strong focus on Kubernetes, Docker, Git, and pipeline automation.
+I currently work extensively on Kubernetes and OpenShift clusters where I handle deployments, CI/CD integrations, troubleshooting production issues, and pipeline optimization.
+I’ve designed and supported pipelines involving Git-based workflows, container image builds, automated testing, security checks, and Kubernetes deployments.
+My strength is in bridging development and operations — making releases faster, safer, and repeatable — and I’m now focused on moving deeper into DevSecOps and enterprise-grade CI/CD architectures.”
+
+If you say this confidently, you already sound like their candidate.
+
+🔹 2. Core CI/CD Pipeline Interview Questions
+CI/CD Architecture
+
+Explain a complete CI/CD pipeline you worked on.
+
+How do you design a pipeline for multi-environment deployment (Dev, QA, Prod)?
+
+What makes a pipeline reliable and repeatable?
+
+How do you handle rollbacks in CI/CD?
+How do you reduce pipeline execution time?
+
+Jenkins / GitLab / Azure DevOps
+
+Difference between declarative and scripted pipelines in Jenkins.
+
+How do you implement parallel stages?
+
+How do you manage pipeline secrets securely?
+
+How do you version your pipeline code?
+
+How do you handle failed builds automatically?
+
+🔹 3. Git & Version Control
+
+Explain Git branching strategies (GitFlow vs Trunk-Based).
+
+How do you enforce code quality before merge?
+
+What happens during a merge conflict and how do you resolve it?
+
+How do you protect main branch in enterprise setups?
+
+🔹 4. Kubernetes + Docker (Your Weapon — They Will Go Deep)
+
+How does your CI/CD pipeline deploy to Kubernetes?
+
+How do you handle configuration differences across clusters?
+
+Blue-Green vs Canary deployments in Kubernetes.
+
+How do you implement zero-downtime deployments?
+
+How do you manage secrets in Kubernetes?
+
+How do you integrate image scanning into your pipeline?
+
+If you fumble these, your CKA becomes useless. Be sharp.
+
+🔹 5. DevSecOps & Security (Critical for this role)
+
+How do you integrate security scanning in CI/CD?
+
+What is “policy as code”?
+
+How do you scan container images for vulnerabilities?
+
+How do you stop vulnerable code from reaching production?
+
+How do you manage secrets in pipelines? (Vault, AWS Secrets Manager, etc.)
+
+🔹 6. Automation & Scripting
+
+Where do you use Python/Bash in your pipelines?
+
+Write a simple example of automating deployment using a script.
+
+Why is idempotency important in automation?
+
+🔹 7. Monitoring & Observability
+
+How do you monitor pipeline health?
+
+How do Prometheus and Grafana fit into CI/CD?
+
+How do you troubleshoot slow pipelines?
+
+🔹 8. Cloud & IaC
+
+How do you provision infrastructure automatically?
+
+Terraform vs CloudFormation — when and why?
+
+How do pipelines change in multi-cloud environments?
+
+🔹 9. Scenario-Based (They WILL ask these)
+
+A deployment fails in production — what do you do?
+
+Pipeline is slow — management is angry — fix it.
+
+Security team blocks release due to vulnerabilities — your approach?
+
+Developers want faster releases without breaking security — how do you balance?
+
+🔹 10. Leadership & Process
+
+How do you onboard a new team into CI/CD?
+How do you enforce best practices?
+
+How do you perform pipeline code reviews?
+
+How do you mentor juniors on DevOps?
